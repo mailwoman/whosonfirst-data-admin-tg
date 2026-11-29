@@ -9,7 +9,20 @@
     "geom:bbox":"0.69563,7.20365,0.69563,7.20365",
     "geom:latitude":7.20365,
     "geom:longitude":0.69563,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"2597444",
+    "gn:asciiname":"Danyi-Apeyeme",
+    "gn:country_code":"TG",
+    "gn:dem":762,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132463,
+    "gn:latitude":7.20365,
+    "gn:longitude":0.69563,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Danyi-Ap\u00e9y\u00e9m\u00e9",
     "gn:population":5850,
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561193 (Kloto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132463: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132463"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895059479,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Danyi-Ap\u00e9y\u00e9m\u00e9",
     "wof:parent_id":1108561193,
     "wof:placetype":"locality",

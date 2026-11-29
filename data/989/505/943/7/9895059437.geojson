@@ -9,6 +9,19 @@
     "geom:bbox":"0.41342,10.96631,0.41342,10.96631",
     "geom:latitude":10.96631,
     "geom:longitude":0.41342,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2597447",
+    "gn:asciiname":"Kpembonle",
+    "gn:country_code":"TG",
+    "gn:dem":218,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12501061,
+    "gn:latitude":10.96631,
+    "gn:longitude":0.41342,
+    "gn:modification_date":"2022-12-10",
+    "gn:name":"Kpembonle",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421191833 (Kpendjal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12501061: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12501061"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059437,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Kpembonle",
     "wof:parent_id":421191833,
     "wof:placetype":"locality",

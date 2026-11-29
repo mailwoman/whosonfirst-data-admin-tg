@@ -9,6 +9,19 @@
     "geom:bbox":"0.78668,10.85663,0.78668,10.85663",
     "geom:latitude":10.85663,
     "geom:longitude":0.78668,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2597447",
+    "gn:asciiname":"Djatinga",
+    "gn:country_code":"TG",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12746386,
+    "gn:latitude":10.85663,
+    "gn:longitude":0.78668,
+    "gn:modification_date":"2024-02-15",
+    "gn:name":"Djatinga",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421191833 (Kpendjal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12746386: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12746386"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059446,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Djatinga",
     "wof:parent_id":421191833,
     "wof:placetype":"locality",

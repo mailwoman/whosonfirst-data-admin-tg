@@ -9,6 +9,19 @@
     "geom:bbox":"0.26672,10.42965,0.26672,10.42965",
     "geom:latitude":10.42965,
     "geom:longitude":0.26672,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2365189",
+    "gn:asciiname":"Tambinamone",
+    "gn:country_code":"TG",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750413,
+    "gn:latitude":10.42965,
+    "gn:longitude":0.26672,
+    "gn:modification_date":"2024-04-11",
+    "gn:name":"Tambinamone",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561161 (Oti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750413: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750413"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059452,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Tambinamone",
     "wof:parent_id":1108561161,
     "wof:placetype":"locality",

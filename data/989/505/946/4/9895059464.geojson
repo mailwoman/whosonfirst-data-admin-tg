@@ -9,6 +9,19 @@
     "geom:bbox":"0.38561,10.9278,0.38561,10.9278",
     "geom:latitude":10.9278,
     "geom:longitude":0.38561,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2367163",
+    "gn:asciiname":"Bamone",
+    "gn:country_code":"TG",
+    "gn:dem":247,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909431,
+    "gn:latitude":10.9278,
+    "gn:longitude":0.38561,
+    "gn:modification_date":"2024-07-07",
+    "gn:name":"Bamone",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561157 (Tone), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909431: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909431"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059464,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Bamone",
     "wof:parent_id":1108561157,
     "wof:placetype":"locality",

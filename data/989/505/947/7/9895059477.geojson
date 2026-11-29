@@ -9,6 +9,19 @@
     "geom:bbox":"0.80498,10.81416,0.80498,10.81416",
     "geom:latitude":10.81416,
     "geom:longitude":0.80498,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2597447",
+    "gn:asciiname":"Nannagrigou",
+    "gn:country_code":"TG",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132058,
+    "gn:latitude":10.81416,
+    "gn:longitude":0.80498,
+    "gn:modification_date":"2024-11-17",
+    "gn:name":"Nannagrigou",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421191833 (Kpendjal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132058: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132058"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059477,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Nannagrigou",
     "wof:parent_id":421191833,
     "wof:placetype":"locality",

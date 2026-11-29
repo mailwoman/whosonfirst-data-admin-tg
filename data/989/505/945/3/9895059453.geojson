@@ -9,6 +9,19 @@
     "geom:bbox":"0.25846,10.42775,0.25846,10.42775",
     "geom:latitude":10.42775,
     "geom:longitude":0.25846,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2365189",
+    "gn:asciiname":"Yamchekne",
+    "gn:country_code":"TG",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750414,
+    "gn:latitude":10.42775,
+    "gn:longitude":0.25846,
+    "gn:modification_date":"2024-04-11",
+    "gn:name":"Yamch\u00e9kn\u00e9",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561161 (Oti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750414: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750414"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059453,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Yamch\u00e9kn\u00e9",
     "wof:parent_id":1108561161,
     "wof:placetype":"locality",
