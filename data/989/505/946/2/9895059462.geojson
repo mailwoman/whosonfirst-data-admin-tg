@@ -9,6 +9,19 @@
     "geom:bbox":"0.55541,10.31687,0.55541,10.31687",
     "geom:latitude":10.31687,
     "geom:longitude":0.55541,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2365189",
+    "gn:asciiname":"Bonzoukou",
+    "gn:country_code":"TG",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909419,
+    "gn:latitude":10.31687,
+    "gn:longitude":0.55541,
+    "gn:modification_date":"2024-07-06",
+    "gn:name":"Bonzoukou",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561161 (Oti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909419: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909419"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059462,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Bonzoukou",
     "wof:parent_id":1108561161,
     "wof:placetype":"locality",

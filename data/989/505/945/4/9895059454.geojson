@@ -9,6 +9,19 @@
     "geom:bbox":"0.20875,10.42876,0.20875,10.42876",
     "geom:latitude":10.42876,
     "geom:longitude":0.20875,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2365189",
+    "gn:asciiname":"Nagouni",
+    "gn:country_code":"TG",
+    "gn:dem":145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750415,
+    "gn:latitude":10.42876,
+    "gn:longitude":0.20875,
+    "gn:modification_date":"2024-04-11",
+    "gn:name":"Nagouni",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561159 (Tandjouare), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750415: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750415"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059454,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Nagouni",
     "wof:parent_id":1108561159,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"0.29174,10.90382,0.29174,10.90382",
     "geom:latitude":10.90382,
     "geom:longitude":0.29174,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2367163",
+    "gn:asciiname":"Kabilagou I",
+    "gn:country_code":"TG",
+    "gn:dem":282,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645286,
+    "gn:latitude":10.90382,
+    "gn:longitude":0.29174,
+    "gn:modification_date":"2026-05-17",
+    "gn:name":"Kabilagou I",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561157 (Tone), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645286"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059481,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Kabilagou I",
     "wof:parent_id":1108561157,
     "wof:placetype":"locality",

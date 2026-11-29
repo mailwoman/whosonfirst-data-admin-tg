@@ -9,6 +9,19 @@
     "geom:bbox":"0.61468,10.42598,0.61468,10.42598",
     "geom:latitude":10.42598,
     "geom:longitude":0.61468,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2365189",
+    "gn:asciiname":"Namoumale",
+    "gn:country_code":"TG",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909424,
+    "gn:latitude":10.42598,
+    "gn:longitude":0.61468,
+    "gn:modification_date":"2024-07-06",
+    "gn:name":"Namoumale",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561161 (Oti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909424: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909424"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059463,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Namoumale",
     "wof:parent_id":1108561161,
     "wof:placetype":"locality",

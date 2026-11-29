@@ -9,6 +9,19 @@
     "geom:bbox":"0.75648,10.88793,0.75648,10.88793",
     "geom:latitude":10.88793,
     "geom:longitude":0.75648,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2597447",
+    "gn:asciiname":"Kpakparga",
+    "gn:country_code":"TG",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12746388,
+    "gn:latitude":10.88793,
+    "gn:longitude":0.75648,
+    "gn:modification_date":"2024-02-15",
+    "gn:name":"Kpakparga",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421191833 (Kpendjal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12746388: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12746388"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059447,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Kpakparga",
     "wof:parent_id":421191833,
     "wof:placetype":"locality",

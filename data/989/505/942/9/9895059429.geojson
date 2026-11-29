@@ -9,6 +9,19 @@
     "geom:bbox":"0.60876,10.96834,0.60876,10.96834",
     "geom:latitude":10.96834,
     "geom:longitude":0.60876,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2597447",
+    "gn:asciiname":"Tambima",
+    "gn:country_code":"TG",
+    "gn:dem":231,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12470275,
+    "gn:latitude":10.96834,
+    "gn:longitude":0.60876,
+    "gn:modification_date":"2022-05-12",
+    "gn:name":"Tambima",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421191833 (Kpendjal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12470275: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12470275"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059429,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Tambima",
     "wof:parent_id":421191833,
     "wof:placetype":"locality",

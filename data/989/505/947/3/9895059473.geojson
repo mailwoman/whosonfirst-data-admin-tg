@@ -9,6 +9,19 @@
     "geom:bbox":"0.52347,10.64104,0.52347,10.64104",
     "geom:latitude":10.64104,
     "geom:longitude":0.52347,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"2365189",
+    "gn:asciiname":"Tchamignoti",
+    "gn:country_code":"TG",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13100549,
+    "gn:latitude":10.64104,
+    "gn:longitude":0.52347,
+    "gn:modification_date":"2024-10-10",
+    "gn:name":"Tchamignoti",
+    "gn:timezone":"Africa/Lome",
     "iso:country":"TG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561161 (Oti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13100549: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13100549"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895059473,
-    "wof:lastmodified":1795735114,
+    "wof:lastmodified":1795933176,
     "wof:name":"Tchamignoti",
     "wof:parent_id":1108561161,
     "wof:placetype":"locality",
